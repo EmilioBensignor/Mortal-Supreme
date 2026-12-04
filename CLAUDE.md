@@ -115,7 +115,7 @@ Reglas:
 
 - `resyncFinishedTournamentWinner` corona al puntero por puntos: editar un resultado en un torneo finalizado cuyo campeón salió de un desempate puede pisarlo.
 - Dos lockfiles (`package-lock.json` y `pnpm-lock.yaml`); falta decidir si se borra el de npm.
-- Existe el torneo "🧪 Torneo de prueba" (`bdca466d-ebe7-42b8-98d5-bf5c283ce236`) con jugadores reales: suma a las stats mientras exista.
+- El "Torneo del 28/11/2026" se cargó a mano (no se pudo anotar en vivo): tiene tabla de posiciones y campeón, pero no rounds ni matches.
 
 # ━━━━━━ ZONA 3 · HISTORIAL (no vigente) ━━━━━━
 
